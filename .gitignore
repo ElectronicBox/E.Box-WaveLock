@@ -1,0 +1,13 @@
+/build/
+/obj_dir/
+/sim/build/
+/sim/out/
+*.vcd
+*.fst
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.lib
+*.pdb

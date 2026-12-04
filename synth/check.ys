@@ -1,0 +1,8 @@
+read_verilog -sv rtl/channel_tracker.sv rtl/thermal_arbiter.sv rtl/wavelock_top.sv
+hierarchy -check -top wavelock_top
+proc
+check -assert
+stat
+synth -top wavelock_top -run begin:coarse
+check -assert
+stat

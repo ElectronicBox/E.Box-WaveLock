@@ -1,0 +1,4 @@
+policy,cycles,packets_sent,expected_packet_drops,locked_channel_cycles,lock_uptime_pct,mean_ber,heater_energy_mJ,energy_pJ_per_delivered_bit,peak_global_heater_mW,peak_thermal_violation_mW,thermal_budget_violations,reallocation_requests
+static_lock,1800,22320,398.203,1863,12.938,4.160989e-07,0.084715,3.016118,47.063776,0.000000,0,0
+periodic_sweep,1800,22320,35.105,13380,92.917,1.361770e-08,0.071408,2.788752,47.063776,0.000000,0,0
+E.Box WaveLock,1800,22320,10.827,14399,99.993,1.852432e-09,0.070587,2.774410,47.821896,0.000000,0,0
