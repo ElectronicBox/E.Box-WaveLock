@@ -63,6 +63,9 @@ Observed locally with CMake 4.3.1 and MSVC 19.51.36260.0; benchmark command:
 | Periodic full sweep | 22,320 | 35.105 | 92.917% | 1.361770e-8 | 2.788752 | 0.071408 | 47.063776 | 0 |
 | E.Box WaveLock | 22,320 | 10.827 | 99.993% | 1.852432e-9 | 2.774410 | 0.070587 | 47.821896 | 0 |
 
+`peak_thermal_violation_mW` is the maximum per-cycle heater-power excess
+above either the 100 mW global budget or a 32 mW tile budget. The CSV records
+`0.000000` mW for all three policies.
 The CSV contains three policy data rows (four lines including its header).
 Thermal-budget violations and peak budget excess were zero for all policies.
 The benchmark ran 1,800 cycles and completed with exit code 0. The installed

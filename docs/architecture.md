@@ -48,6 +48,11 @@ events. Results are deterministic and exported by `sim/wavelock_sim.cpp`.
 These equations are illustrative system-level assumptions, not a calibrated
 device or process model.
 
+The reported `peak_thermal_violation_mw` is the maximum, over simulated
+cycles, of the positive excess above the 100 mW global heater-power cap or
+the 32 mW per-tile cap. The 1,800-cycle benchmark recorded 0.000000 mW
+peak excess and zero violating cycles for each policy.
+
 ## RTL timing and safety
 
 Each accepted telemetry vector produces one registered tuning/status response.
